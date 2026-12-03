@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+vendor/
+*.safetensors
+*.pt
+results/*
+!results/Qwen3*.json
+!results/cerebras_kept_experts.json
+!results/ppl-row-ids.json
+!results/stage1_report.md
