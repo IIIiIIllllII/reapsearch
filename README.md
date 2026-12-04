@@ -14,6 +14,10 @@ Can a single GPU reproduce the expert choices in Cerebras’ pruned Qwen3-Coder 
 
 The independent pilot matched **4,634 of 4,944 retained positions** across 48 layers. Pooled Jaccard was **0.8820**, above the 0.85 target. Both pruned checkpoints produced higher English perplexity than the original on this fixture. [Results and limitations](results/stage1_report.md)
 
+## English and code calibration
+
+Stage 2 tests whether replacing part of the pilot calibration budget with general English and instruction data recovers English quality. It compares the selected calibration mix and the original mix at four additional expert pruning ratios, using the Stage 1 fixtures and 256 fixed LiveCodeBench tasks. [Stage 2 reproduction guide](stage2/README.md)
+
 ## How the pilot works
 
 1. **Observe.** Run the full BF16 model over 448 packed sequences from each of six calibration components, up to 16,384 tokens per pack. For each routed expert, average its output norm weighted by its renormalized top-k router weight over the valid tokens sent to it.
