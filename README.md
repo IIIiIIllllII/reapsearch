@@ -6,12 +6,13 @@ Can a single GPU reproduce the expert choices in Cerebras’ pruned Qwen3-Coder 
 
 **Cerebras retained 103 of 128 routed experts in every one of the 48 layers.** We matched all 4,944 retained experts by hashing their BF16 gate, up, and down projection weights. That gives an exact pruning rate of **19.53125%** and a reference set against which to test our own selection. [Recovered expert IDs by layer](results/cerebras_kept_experts.json)
 
-| Checkpoint | Python perplexity ↓ | English perplexity ↓ |
-|---|---:|---:|
-| Original Qwen3-Coder | 3.3996 | 14.2958 |
-| Cerebras REAP | 3.6489 | 20.0204 |
+| Checkpoint | Python PPL ↓ | English PPL ↓ | HumanEval+ pass@1 | MBPP+ pass@1 |
+|---|---:|---:|---:|---:|
+| Original | 3.3996 | 14.2958 | 89.02% (146/164) | 74.07% (280/378) |
+| Cerebras | 3.6489 | 20.0204 | 88.41% (145/164) | 74.60% (282/378) |
+| Local REAP | 3.6436 | 19.9547 | 87.20% (143/164) | 74.34% (281/378) |
 
-Both models scored the same 16,008 Python tokens and 10,602 English tokens. On these fixtures, English perplexity rose by about 40% after pruning. **Independent reproduction is still pending** in the published results. The report also records the preliminary Hugging Face generation scores and tracks the three-model vLLM evaluation. [Experiment report](results/stage1_report.md)
+The independent pilot matched **4,634 of 4,944 retained positions** across 48 layers. Pooled Jaccard was **0.8820**, above the 0.85 target. Both pruned checkpoints produced higher English perplexity than the original on this fixture. [Results and limitations](results/stage1_report.md)
 
 ## How the pilot works
 

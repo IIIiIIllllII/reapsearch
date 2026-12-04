@@ -10,3 +10,4 @@ results/*
 !results/cerebras_kept_experts.json
 !results/ppl-row-ids.json
 !results/stage1_report.md
+!results/pilot-448/
