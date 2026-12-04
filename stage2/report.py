@@ -38,6 +38,15 @@ for mix in ['M1','M2']:
     path=root/f'{mix}-budget.json'
     if path.exists():
         d=read(path);s.append(f"{mix} has {d['valid_tokens']:,} valid tokens. Its replacement adds {d['replaced_tokens']:,} tokens ({d['replaced_fraction']:.3%} of M0).")
+baseline_kept=root/'M0-103-kept.json'
+if baseline_kept.exists():
+    base_ids=read(baseline_kept)
+    for mix in ('M1','M2'):
+        path=root/f'{mix}-103-kept.json'
+        if path.exists():
+            ids=read(path)
+            swaps=[len(set(base_ids[i])-set(ids[i])) for i in base_ids]
+            s.append(f"At the fixed ratio, {mix} changes {sum(swaps):,} of 4,944 kept positions versus M0, across {sum(x>0 for x in swaps)} of 48 layers.")
 s+=['','Observation accumulates routed counts, gate sums, activation norm sums and weighted norm sums. For each complete pack replaced, subtract its original contribution and add the replacement contribution before dividing by routed counts. Assert equal valid-token and routing totals in each of 48 layers. Each pruning ratio uses the same saved score vector for its mix. Source revisions, row IDs, token spans and pack assignments are recorded in the [English manifest](stage2/english-manifest.json) and [chat manifest](stage2/chat-manifest.json).',
 '## Ratio sweep',header]
 winner=read(root/'selection.json')['best'] if (root/'selection.json').exists() else None
