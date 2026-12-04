@@ -16,6 +16,11 @@ def run(label,step,*cmd):
     with (root/f'{label.replace("/","-")}-{step}.log').open('a') as log:
         env=dict(os.environ)
         if step.endswith('score'):env['TMPDIR']=str(scratch/'tmp')
+        if step=='generation':
+            cache=root/'.runtime-cache'
+            cache.mkdir(exist_ok=True)
+            for variable,folder in [('VLLM_CACHE_ROOT','vllm'),('TORCHINDUCTOR_CACHE_DIR','inductor'),('TRITON_CACHE_DIR','triton')]:
+                env[variable]=str((cache/folder).resolve())
         proc=subprocess.run([py,'scripts/log_step.py',label,step,*map(str,cmd)],stdout=log,stderr=subprocess.STDOUT,env=env)
     if proc.returncode: raise RuntimeError(f'{label} {step} failed: see {log.name}')
 
