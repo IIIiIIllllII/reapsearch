@@ -1,3 +1,4 @@
+import os
 import argparse
 import csv
 import datetime
@@ -55,11 +56,11 @@ def log(model,config,metrics,seconds,peak):
     with p.open('a') as f:
         w=csv.writer(f)
         if f.tell()==0: w.writerow(['timestamp','model','stage','config','metrics','wall_time_s','peak_vram_bytes'])
-        w.writerow([datetime.datetime.now(datetime.timezone.utc).isoformat(),model,1,json.dumps(config),json.dumps(metrics),seconds,peak])
+        w.writerow([datetime.datetime.now(datetime.timezone.utc).isoformat(),model,int(os.getenv('EXPERIMENT_STAGE','1')),json.dumps(config),json.dumps(metrics),seconds,peak])
 
 
 @torch.inference_mode()
-def run(model,label):
+def run(model,label,lcb=None,lcb_only=False):
     root=Path('results')
     out=root/(label+'-vllm')
     out.mkdir(exist_ok=True)
@@ -75,7 +76,12 @@ def run(model,label):
     llm=LLM(model=model,dtype='bfloat16',max_model_len=8192,seed=42,gpu_memory_utilization=.88,generation_config='vllm')
     tok=llm.get_tokenizer()
     log(label+'-vllm',{'step':'load'}, {}, time.monotonic()-start,peak[0])
-    for name in ('samples','humaneval','mbpp'):
+    suites=['samples','humaneval','mbpp']
+    if lcb: suites.append('lcb')
+    if lcb_only:
+        if not lcb: raise ValueError('missing LCB fixture')
+        suites=['lcb']
+    for name in suites:
         start=time.monotonic()
         peak[0]=0
         path=out/f'{name}.json'
@@ -84,6 +90,8 @@ def run(model,label):
             for fn,arg,_,prompt in TOOLS:
                 tool=dict(type='function',function=dict(name=fn,description=fn.replace('_',' '),parameters=dict(type='object',properties={arg:dict(type='string')},required=[arg])))
                 rows.append(dict(prompt=prompt,tools=[tool]))
+        elif name=='lcb':
+            rows=json.loads(Path(lcb).read_text())
         else:
             rows=json.loads((root/'fixtures'/f'{name}.json').read_text())
         done=json.loads(path.read_text()) if path.exists() else []
@@ -93,7 +101,9 @@ def run(model,label):
             batch=rows[j:j+64]
             inputs=[]
             for row in batch:
-                if name=='samples':
+                if name=='lcb':
+                    inputs.append(row['prompt'])
+                elif name=='samples':
                     inputs.append(tok.apply_chat_template([dict(role='user',content=row['prompt'])],tools=row['tools'],tokenize=False,add_generation_prompt=True))
                 else:
                     content='Please provide a self-contained Python script that solves the following problem in a markdown code block:\n```\n'+row['prompt'].strip()+'\n```\n'
@@ -117,5 +127,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('model')
     p.add_argument('label')
+    p.add_argument('--lcb')
+    p.add_argument('--lcb-only',action='store_true')
     a=p.parse_args()
-    run(a.model,a.label)
+    run(a.model,a.label,a.lcb,a.lcb_only)

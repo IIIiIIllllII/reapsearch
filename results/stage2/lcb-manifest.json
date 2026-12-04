@@ -1,0 +1,1288 @@
+{
+  "revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+  "shard": "test.jsonl",
+  "seed": 42,
+  "eligible": 400,
+  "tasks": [
+    {
+      "task_id": "atcoder-abc301_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc301_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc301_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc301_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc301_f",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc302_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc303_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc303_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc303_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc303_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc303_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc304_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc304_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc304_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc304_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc305_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc305_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc305_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc306_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc306_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc306_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc307_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc307_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc307_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc307_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc308_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc308_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc308_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc308_f",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc309_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc309_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc309_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc310_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc310_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc310_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc310_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc310_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc311_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc311_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc311_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc311_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc312_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc312_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc312_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc312_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc313_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc314_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc314_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc314_f",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc315_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc315_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc315_f",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc318_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc318_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc318_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc318_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc318_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc319_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc319_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc320_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc320_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc320_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc321_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc321_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc322_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc322_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc323_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc323_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc323_d",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc323_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc324_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc324_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc324_d",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc324_f",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc325_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc325_b",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc325_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc325_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc326_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc326_d",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc326_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc327_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc327_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc327_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc328_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc328_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc328_d",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc328_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc329_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc329_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc329_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc329_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc329_f",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc330_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc330_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc330_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc331_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc331_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc331_d",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc331_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc332_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc332_d",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc333_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc333_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc334_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc334_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc335_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc335_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc336_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc336_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc336_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc337_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc337_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc337_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc338_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc338_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc338_d",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc338_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc339_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc339_b",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc339_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc340_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc340_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc341_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc341_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc341_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc341_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc341_f",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc342_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc342_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc342_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc342_e",
+      "difficulty": "hard",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc343_a",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc343_b",
+      "difficulty": "easy",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc343_c",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "atcoder-abc343_d",
+      "difficulty": "medium",
+      "platform": "atcoder"
+    },
+    {
+      "task_id": "codeforces-1873_A",
+      "difficulty": "easy",
+      "platform": "codeforces"
+    },
+    {
+      "task_id": "codeforces-1873_D",
+      "difficulty": "easy",
+      "platform": "codeforces"
+    },
+    {
+      "task_id": "codeforces-1883_C",
+      "difficulty": "medium",
+      "platform": "codeforces"
+    },
+    {
+      "task_id": "codeforces-1899_A",
+      "difficulty": "easy",
+      "platform": "codeforces"
+    },
+    {
+      "task_id": "codeforces-1899_B",
+      "difficulty": "hard",
+      "platform": "codeforces"
+    },
+    {
+      "task_id": "leetcode-2727",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2754",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2755",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2756",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2785",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2792",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2800",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2802",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2808",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2810",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2811",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2812",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2816",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2824",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2828",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2844",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2847",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2848",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2849",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2854",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2856",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2857",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2866",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2867",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2869",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2870",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2872",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2876",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2877",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2879",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2881",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2882",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2883",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2884",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2886",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2888",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2893",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2916",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2917",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2919",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2920",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2952",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2953",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2979",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2998",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-2999",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3000",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3017",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3018",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3019",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3024",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3025",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3031",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3033",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3034",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3044",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3045",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3046",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3047",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3055",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3081",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3091",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3093",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3094",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3106",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3141",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3151",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3153",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3154",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3164",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3166",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3171",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3176",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3192",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3195",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3196",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3199",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3200",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3203",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3207",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3210",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3212",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3220",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3225",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3226",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3227",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3228",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3229",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3230",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3231",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3234",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3235",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3239",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3240",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3243",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3249",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3251",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3252",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3261",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3262",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3265",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3267",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3269",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3279",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3297",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3298",
+      "difficulty": "hard",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3299",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3308",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3309",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3311",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3317",
+      "difficulty": "medium",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3320",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3324",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3331",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    },
+    {
+      "task_id": "leetcode-3347",
+      "difficulty": "easy",
+      "platform": "leetcode"
+    }
+  ]
+}

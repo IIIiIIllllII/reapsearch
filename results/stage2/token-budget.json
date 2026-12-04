@@ -1,0 +1,16 @@
+{
+  "packs": 2688,
+  "valid_tokens": 44011583,
+  "english": {
+    "packs": 672,
+    "valid_tokens": 11002823,
+    "share": 0.24999834702605447,
+    "unique_source_rows": 10775
+  },
+  "chat": {
+    "packs": 269,
+    "valid_tokens": 4404467,
+    "share": 0.1000751779366809,
+    "unique_source_rows": 3710
+  }
+}
