@@ -75,6 +75,13 @@ def evaluate(mix,keep,statsdir,existing=None):
         if shutil.disk_usage(scratch).free+resident<needed:raise RuntimeError('insufficient checkpoint scratch')
         run(label,'prune',py,'compress/prune_experts.py',model,statsdir,checkpoint,'--keep',keep,'--samples',2688,'--keep-shared-experts')
         kept={str(i):json.loads((checkpoint/f'kept-{i}.json').read_text()) for i in range(48)}
+        if any(len(ids)!=keep or len(set(ids))!=keep for ids in kept.values()):
+            raise ValueError('invalid kept-expert set')
+        if existing=='ours':
+            for layer,ids in kept.items():
+                reference=json.loads((Path('results/our_kept')/f'kept-{layer}.json').read_text())
+                if reference!=ids:
+                    raise ValueError(f'Stage 1 metric reuse requires identical experts at layer {layer}')
         save(root/f'{mix}-{keep}-kept.json',kept)
     if not existing:run(label,'ppl',py,'eval/perplexity.py',checkpoint,label)
     out=Path('results')/(label+'-vllm')
