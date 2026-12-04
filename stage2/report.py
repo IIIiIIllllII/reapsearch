@@ -58,15 +58,24 @@ if winner:
     s.append(f'The mix-selection rule chose {winner}.')
     full=[read(root/f'{winner}-{k}-metrics.json') for k in [103,96,64,48,32] if (root/f'{winner}-{k}-metrics.json').exists()]
     if len(full)==5:
-        prev=full[0]
+        anchor=full[0]
+        baseline=read(root/'M0-103-metrics.json')
+        s.append(f"At 19.53% pruning, {winner} changes English PPL by {anchor['english']/baseline['english']-1:+.2%} and Python PPL by {anchor['python']/baseline['python']-1:+.2%} versus M0. Relative to the unpruned model the differences are {anchor['english']/original['english']-1:+.2%} and {anchor['python']/original['python']-1:+.2%}, respectively.")
+        def declines(a,b):
+            flags=[k for k in ('english','python') if b[k]/a[k]-1>=.15]
+            flags.extend(k for k in ('humaneval','mbpp','lcb') if a[k][0]/a[k][1]-b[k][0]/b[k][1]>=.05)
+            return flags
+        first=declines(original,anchor)
+        if first:
+            s.append(f"The first tested pruning ratio (19.53%) already crosses the quality threshold relative to the original on {', '.join(first)}. For a deployment constrained by that threshold, 0% is the highest tested ratio before the first sharp decline. The interval between 0% and 19.53% remains unmeasured.")
+        prev=anchor
         for d in full[1:]:
-            falls=[k for k in ['english','python'] if d[k]/prev[k]-1>=.15]
-            falls += [k for k in ['lcb','humaneval','mbpp'] if prev[k][0]/prev[k][1]-d[k][0]/d[k][1]>=.05]
+            falls=declines(prev,d)
             if falls:
-                s.append(f"Use at most {prev['pruned']:.2%} routed-expert pruning on these fixtures. The next tested ratio, {d['pruned']:.2%}, crosses the predeclared step-change threshold on {', '.join(falls)}.")
+                s.append(f"Among the pruned models, the first additional sharp decline occurs from {prev['pruned']:.2%} to {d['pruned']:.2%} on {', '.join(falls)}. The lower of those two ratios is the operating point if the initial pruning loss is acceptable.")
                 break
             prev=d
-        else:s.append('75% is the highest tested ratio, with no single adjacent step meeting the threshold. Cumulative losses still matter.')
+        else:s.append('Among pruned models, 75% is the highest tested ratio and no single adjacent step crosses the threshold. See the original row for cumulative losses.')
 else:s.append('Pending ablation and sweep results.')
 s.append('The descriptive step-change rule flags an adjacent increase of at least 15% in either perplexity or a decline of at least 5 percentage points in any code pass rate. It assesses additional pruning beyond the 19.53% anchor. Inspect the original row for the cost already incurred at the anchor.')
 s+=['## Timings','Per-step wall time is logged in seconds. Wrapper timings include any child steps; overlapping entries must not be added together. GPU memory for wrapper steps is device-wide.','','| Model/mix | Step | Seconds | Peak GiB |','|---|---|---:|---:|']
