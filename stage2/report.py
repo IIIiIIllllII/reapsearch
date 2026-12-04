@@ -28,7 +28,7 @@ def allmetrics():
     return [read(p) for p in root.glob('*-metrics.json')]
 
 header='| Mix | Pruned | English PPL ↓ | Python PPL ↓ | HumanEval+ | MBPP+ | LCB subset |\n|---|---:|---:|---:|---:|---:|---:|'
-s=['# Stage 2 · Qwen3-Coder-30B-A3B-Instruct','## Calibration mix ablation',header,metricrow('base',128)]
+s=['# Stage 2 · Qwen3-Coder-30B-A3B-Instruct','One NVIDIA RTX PRO 6000 Blackwell Max-Q (96 GB) ran the full BF16 observer. Transformers computes perplexity and vLLM runs generation. The original model revision, upstream REAP revision and fixed Stage 1 fixtures are documented in the [reproduction report](stage1_report.md).','## Calibration mix ablation',header,metricrow('base',128)]
 s.extend(metricrow(m,103) for m in ['M0','M1','M2'])
 s+=['','M0 reuses Stage 1 pilot statistics and its existing perplexity, HumanEval+, MBPP+ and chat outputs. M1 replaces 112 of 448 packs in each component with FineWeb-Edu text. M2 retains this English content and replaces another 269 M0 packs with UltraChat SFT conversations rendered using the Qwen template. Selection is seeded at 42 and stratified by original component. Each replacement keeps its original valid-token mask. The complete context of every retained pack is unchanged. All models retain eight active experts per token.']
 if (root/'token-budget.json').exists():
