@@ -70,6 +70,14 @@ if winner:
         anchor=full[0]
         baseline=read(root/'M0-103-metrics.json')
         s.append(f"At 19.53% pruning, {winner} changes English PPL by {anchor['english']/baseline['english']-1:+.2%} and Python PPL by {anchor['python']/baseline['python']-1:+.2%} versus M0. Relative to the unpruned model the differences are {anchor['english']/original['english']-1:+.2%} and {anchor['python']/original['python']-1:+.2%}, respectively.")
+        if winner!='M0':
+            lcb0=read(root/'M0-103-vllm/lcb_eval_results.json')
+            lcb1=read(root/f'{winner}-103-vllm/lcb_eval_results.json')
+            assert lcb0.keys()==lcb1.keys()
+            gains=sum(lcb1[k]['passed'] and not lcb0[k]['passed'] for k in lcb0)
+            losses=sum(lcb0[k]['passed'] and not lcb1[k]['passed'] for k in lcb0)
+            closed=(baseline['english']-anchor['english'])/(baseline['english']-original['english'])
+            s.append(f"{winner} closes {closed:.1%} of M0's absolute English PPL gap to the original. At the same pruning ratio, moving from M0 to {winner} gains {gains} LiveCodeBench passes and loses {losses} on the same 256 problems ({(gains-losses)*100/len(lcb0):+.2f} percentage points).")
         def declines(a,b):
             flags=[k for k in ('english','python') if b[k]/a[k]-1>=.15]
             flags.extend(k for k in ('humaneval','mbpp','lcb') if a[k][0]/a[k][1]-b[k][0]/b[k][1]>=.05)
