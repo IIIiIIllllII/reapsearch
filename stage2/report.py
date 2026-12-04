@@ -1,6 +1,7 @@
 import csv,json,math,statistics
 from collections import defaultdict
 from pathlib import Path
+from datetime import datetime, timedelta
 from common import root,save
 
 def read(p):return json.loads(p.read_text())
@@ -101,5 +102,13 @@ with Path('results/results.csv').open() as f:
         if row['stage']=='2':
             cfg=json.loads(row['config'])
             s.append(f"| {row['model']} | {cfg['step']} | {float(row['wall_time_s']):.1f} | {int(row['peak_vram_bytes'])/2**30:.2f} |")
+if winner and (root/f'{winner}-32-metrics.json').exists():
+    with Path('results/results.csv').open() as f:
+        events=[(datetime.fromisoformat(r['timestamp']),float(r['wall_time_s']),json.loads(r['config'])['step']) for r in csv.DictReader(f) if r['stage']=='2']
+    start=min(end-timedelta(seconds=secs) for end,secs,_ in events)
+    end=max(t for t,_,_ in events)
+    observation=sum(secs for _,secs,step in events if step in ('removed-english','plus-english','minus-chat','plus-chat'))
+    first_eval=min(t-timedelta(seconds=secs) for t,secs,step in events if step=='generation')
+    s.insert(s.index('## Timings')+1,f"Elapsed from the first logged job through the last evaluation: {(end-start).total_seconds()/3600:.2f} hours. The four observation passes took {observation/3600:.2f} hours in total. Evaluating the models and materializing checkpoints took {(end-first_eval).total_seconds()/3600:.2f} hours from the first baseline generation job. CPU fixture preparation overlapped with observation.")
 path=Path('results/stage2_report.md')
 tmp=path.with_suffix('.tmp');tmp.write_text('\n\n'.join(s).replace('|\n\n|','|\n|')+'\n');tmp.replace(path)
