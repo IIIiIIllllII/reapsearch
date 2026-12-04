@@ -1,3 +1,4 @@
+import os
 """Time an external stage command and append its outcome even on failure."""
 import csv
 import datetime
@@ -28,5 +29,5 @@ path=Path('results/results.csv')
 with path.open('a') as f:
     writer=csv.writer(f)
     if f.tell()==0: writer.writerow(['timestamp','model','stage','config','metrics','wall_time_s','peak_vram_bytes'])
-    writer.writerow([datetime.datetime.now(datetime.timezone.utc).isoformat(),model,1,json.dumps({'step':step,'command':command}),json.dumps(metrics),time.monotonic()-start,peak])
+    writer.writerow([datetime.datetime.now(datetime.timezone.utc).isoformat(),model,int(os.getenv('EXPERIMENT_STAGE','1')),json.dumps({'step':step,'command':command}),json.dumps(metrics),time.monotonic()-start,peak])
 sys.exit(proc.returncode)

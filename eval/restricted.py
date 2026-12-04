@@ -39,4 +39,10 @@ for name in ('socket','connect','ptrace','process_vm_readv','process_vm_writev',
     nr=sec.seccomp_syscall_resolve_name(name.encode())
     checked(sec.seccomp_rule_add(ctx,0x50000|errno.EPERM,nr,0))
 checked(sec.seccomp_load(ctx))
+if sys.argv[1:2]==['--lcb-worker']:
+    import resource
+    resource.setrlimit(resource.RLIMIT_AS,(3*2**30,3*2**30))
+    resource.setrlimit(resource.RLIMIT_FSIZE,(16*2**20,16*2**20))
+    resource.setrlimit(resource.RLIMIT_NPROC,(1,1))
+    os.execv(sys.executable,[sys.executable,'worker.py'])
 os.execv(sys.executable,[sys.executable,'-m','evalplus.evaluate',*sys.argv[1:]])

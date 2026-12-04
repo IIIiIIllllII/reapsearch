@@ -1,3 +1,4 @@
+import os
 """Fixed-seed, token-weighted held-out perplexity using a teacher-forced BF16 forward."""
 import csv,datetime,json,math,sys,time
 from pathlib import Path
@@ -28,6 +29,6 @@ def run(path,label):
         n=sum(r['tokens'] for r in done)
         metrics=dict(samples=len(done),tokens=n,ppl=math.exp(sum(r['nll'] for r in done)/n))
         with Path('results/results.csv').open('a') as f:
-            csv.writer(f).writerow([datetime.datetime.now(datetime.timezone.utc).isoformat(),label,1,json.dumps(dict(step=name,seed=42,cap=1024,backend='transformers-sdpa-bf16')),json.dumps(metrics),time.monotonic()-start,torch.cuda.max_memory_allocated()])
+            csv.writer(f).writerow([datetime.datetime.now(datetime.timezone.utc).isoformat(),label,int(os.getenv('EXPERIMENT_STAGE','1')),json.dumps(dict(step=name,seed=42,cap=1024,backend='transformers-sdpa-bf16')),json.dumps(metrics),time.monotonic()-start,torch.cuda.max_memory_allocated()])
         print(name,metrics,flush=True)
 if __name__=='__main__': run(*sys.argv[1:])
