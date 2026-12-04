@@ -16,7 +16,7 @@ The independent pilot matched **4,634 of 4,944 retained positions** across 48 la
 
 ## English and code calibration
 
-Stage 2 tests whether replacing part of the pilot calibration budget with general English and instruction data recovers English quality. It compares the selected calibration mix and the original mix at four additional expert pruning ratios, using the Stage 1 fixtures and 256 fixed LiveCodeBench tasks. [Stage 2 reproduction guide](stage2/README.md)
+Stage 2 tests whether replacing part of the pilot calibration budget with general English and instruction data recovers English quality. It compares the selected calibration mix and the original mix at four additional expert pruning ratios, using the Stage 1 fixtures and 256 fixed LiveCodeBench tasks. [Stage 2 results](results/stage2_report.md) · [Stage 2 reproduction guide](stage2/README.md)
 
 ## How the pilot works
 
